@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recherche de chemin</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      canvas {
+        touch-action: none;
+        width: 100dvw;
+        height: 100dvh;
+        display: block;
+        background-color: black;
+      }
+      /* PERSONNALISATION : le bouton "Nouveau terrain", posé en haut à droite, par-dessus le canvas */
+      #new-stage {
+        position: fixed;          
+        top: 12px;                
+        right: 12px;              
+        padding: 8px 14px;        
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;       /* coins arrondis */
+        background-color: crimson;   /* fond rouge */
+        color: white;             /* texte blanc, lisible sur le rouge */
+        cursor: pointer;          /* la petite main au survol */
+      }
+    </style>
+    <script src="lib/mainloop.min.js"></script>
+    <script type="module" src="index.js"></script>
+</head>
+<body>
+  <canvas></canvas>
+  <!-- PERSONNALISATION : le bouton qui génère un nouveau terrain -->
+  <button id="new-stage">Nouveau terrain</button>
+</body>
+</html>
